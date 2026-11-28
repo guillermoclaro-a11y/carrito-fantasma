@@ -191,7 +191,7 @@ Cada entrada puede llevar un `hint` (español) y un `hint_en` (inglés).
 > ¿Quieres personalizar tu perfil de Cafecito con buenos textos? Mira
 > [`CAFECITO.md`](CAFECITO.md) (descripción, objetivo, mensaje de agradecimiento… en ES y EN).
 
-> 🌐 ¿Quieres tu propio dominio (`carritofantasma.es`)? Tienes la guía completa paso a paso
+> 🌐 ¿Quieres tu propio dominio (`carritofantasma.app`)? Tienes la guía completa paso a paso
 > en [`DOMINIO.md`](DOMINIO.md) y un verificador de DNS en `tools/check-domain.sh`.
 >
 > 📣 ¿Vas a difundirlo? Mira [`DIFUSION.md`](DIFUSION.md) (kit por canal) y
@@ -207,6 +207,12 @@ análisis completo y las alternativas (blog + AdSense, redes de bajo umbral, pat
 - El sitio **no debe** cobrar dinero real por "compras" ficticias ni pedir datos personales.
 - Deja claro (como ya hace el footer) que es un experimento y que no sustituye ayuda profesional.
 - Mantén la promesa de **cero cookies/rastreadores** si usas esta versión: es parte del atractivo.
+
+## Licencia
+
+El **código** (HTML, JS, CSS y `tools/`) tiene licencia MIT. El **nombre, el logo y los
+textos** de Carrito Fantasma están reservados: si reutilizas el código, cámbialos. Las fotos
+y la tipografía tienen sus propias licencias. Detalle en [LICENSE](LICENSE).
 
 ## Ideas para ampliar
 

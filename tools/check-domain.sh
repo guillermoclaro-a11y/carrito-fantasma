@@ -2,14 +2,14 @@
 # Verifica que un dominio apunta correctamente a GitHub Pages.
 #
 # Uso:
-#   ./tools/check-domain.sh carritofantasma.es
-#   ./tools/check-domain.sh carritofantasma.es guillermoclaro-a11y
+#   ./tools/check-domain.sh carritofantasma.app
+#   ./tools/check-domain.sh carritofantasma.app guillermoclaro-a11y
 #
 # Comprueba los registros A (raíz), el CNAME de www y el estado general.
 
 set -u
 
-DOMAIN="${1:-carritofantasma.es}"
+DOMAIN="${1:-carritofantasma.app}"
 OWNER="${2:-guillermoclaro-a11y}"
 TARGET="$OWNER.github.io"
 

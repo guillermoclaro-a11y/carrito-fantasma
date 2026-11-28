@@ -1,0 +1,38 @@
+Carrito Fantasma — licencias / licenses
+
+1. CÓDIGO (MIT)
+   Se aplica al código fuente: archivos .html, .js, .css y los scripts de tools/.
+   Applies to the source code: .html, .js, .css files and the scripts in tools/.
+
+   Copyright (c) 2026 Guillermo Claro
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+2. MARCA Y CONTENIDO (todos los derechos reservados / all rights reserved)
+   El nombre "Carrito Fantasma" / "Ghost Cart", el logo del carrito fantasma y los
+   textos del sitio (descripciones de productos, mensajes y documentación) no están
+   cubiertos por la licencia MIT. No los uses para publicar otro sitio que pueda
+   confundirse con este. Si reutilizas el código, cambia el nombre, el logo y los textos.
+   The "Carrito Fantasma" / "Ghost Cart" name, the ghost-cart logo and the site's texts
+   are not covered by the MIT license: all rights reserved.
+
+3. MATERIAL DE TERCEROS / THIRD-PARTY MATERIAL
+   - Fotos de productos (assets/img/*.webp): Wikipedia / Wikimedia Commons, cada una con
+     su propia licencia y autor; ver assets/img/credits.json.
+   - Tipografía Bricolage Grotesque (assets/fonts/): SIL Open Font License 1.1.

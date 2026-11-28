@@ -74,7 +74,7 @@ Antes de tocar el DNS, para evitar *domain takeovers*:
 ## 2. Configura el dominio en el repositorio
 
 1. Ve al repo: https://github.com/guillermoclaro-a11y/carrito-fantasma → **Settings** → **Pages**.
-2. En **Custom domain**, escribe tu dominio (p. ej. `carritofantasma.es`) y **Save**.
+2. En **Custom domain**, escribe tu dominio (p. ej. `carritofantasma.app`) y **Save**.
    - GitHub creará un archivo **`CNAME`** en la raíz de la rama `master`.
    - *(Ese archivo ya te lo dejo preparado como `CNAME.example`: solo hay que renombrarlo
      o dejar que GitHub lo cree.)*
@@ -92,7 +92,7 @@ Antes de tocar el DNS, para evitar *domain takeovers*:
 >    puedes activar el proxy naranja si quieres (SSL/TLS → **Full (strict)**).
 > 4. Borra cualquier registro A/AAAA por defecto que Cloudflare haya creado.
 
-### Dominio raíz (apex, `carritofantasma.es`)
+### Dominio raíz (apex, `carritofantasma.app`)
 
 Crea **4 registros A** (nombre `@` o vacío):
 
@@ -133,14 +133,14 @@ Valor:   guillermoclaro-a11y.github.io
 El DNS puede tardar de minutos a 24 h. Para comprobar:
 
 ```bash
-./tools/check-domain.sh carritofantasma.es
+./tools/check-domain.sh carritofantasma.app
 ```
 
 O a mano:
 
 ```bash
-dig carritofantasma.es +noall +answer -t A
-dig www.carritofantasma.es +nostats +nocomments +nocmd
+dig carritofantasma.app +noall +answer -t A
+dig www.carritofantasma.app +nostats +nocomments +nocmd
 ```
 
 Los **A** deben devolver las 4 IPs de GitHub; `www` debe apuntar a `guillermoclaro-a11y.github.io`.
@@ -161,7 +161,7 @@ redirección automática desde `http://` y desde `www`.
 - **Cloudflare delante:** puedes poner Cloudflare como DNS (plan gratis) para tener CDN,
   analítica anónima y más control. Si lo haces, usa los mismos registros (A/CNAME) pero
   con el proxy en gris/morado según prefieras.
-- **Correo:** un dominio te permite también un email tipo `hola@carritofantasma.es`
+- **Correo:** un dominio te permite también un email tipo `hola@carritofantasma.app`
   (gratis con Cloudflare Email Routing reenviando a tu correo).
 
 ---
